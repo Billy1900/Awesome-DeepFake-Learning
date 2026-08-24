@@ -374,3 +374,6 @@ an overview](https://arxiv.org/pdf/2001.06564.pdf)
 * [Reddit: Digital Manipulation](https://www.reddit.com/r/Digital_Manipulation/)
 * [MrDeepFake Forums](https://mrdeepfakes.com/forums/) 🔞
 * [AIVillage](aivillage.slack.com)
+
+
+- [DECEPTRIX](https://github.com/narain-karti/DECEPTRIX) - Explainable multi-modal AI forensic platform combining ViT patch analysis, 2D-DCT frequency falloff, landmark jitter, and MAR/RMS audio-visual synchrony.
